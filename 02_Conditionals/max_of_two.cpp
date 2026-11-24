@@ -2,21 +2,21 @@
 using namespace std;
 
 int main() {
-    int a,b;
+    int num1,num2;
     int max = 0;
 
     cout << "Enter the first number: ";
-    cin >> a;
+    cin >> num1;
     cout << "Enter the second number: ";
-    cin >> b;
+    cin >> num2;
 
-    if (a > b)
+    if (num1 > num2)
     {
-        max = a;
+        max = num1;
         cout << "First number is maximum: " << max << endl;
     }else
     {
-        max = b;
+        max = num2;
         cout << "Second number is maximum: " << max << endl;
     }
     
