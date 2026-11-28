@@ -12,23 +12,23 @@ int main() {
     }
     else if ( marks >= 90)
     {
-        cout << "Grade: A";
+        cout << "Grade: A" << endl;
     }
     else if ( marks >= 80)
     {
-        cout << "Grade: B";
+        cout << "Grade: B" << endl;
     }
     else if ( marks >= 70)
     {
-        cout << "Grade: C";
+        cout << "Grade: C" << endl;
     }
     else if ( marks >= 60)
     {
-        cout << "Grade: D";
+        cout << "Grade: D" << endl;
     }
     else 
     {
-        cout << "Fail";
+        cout << "Fail" << endl;
     }
     
     return 0;

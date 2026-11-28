@@ -6,7 +6,7 @@ int main() {
     cout << "Enter the number: ";
     cin >> n;
 
-    for (int i = n; i >= 1; i--)
+    for (int i = 1; i <= n; i++) //for prinitng reverse numbers use (int i = n; i >= 1; i--)
     {
         cout << i << " " ;
     }

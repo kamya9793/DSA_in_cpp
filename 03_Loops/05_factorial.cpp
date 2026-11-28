@@ -19,5 +19,6 @@ int main() {
     {
         cout << "Invalid input" << endl;
     }
+    
     return 0;
 }

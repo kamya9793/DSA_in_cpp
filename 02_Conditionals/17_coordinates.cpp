@@ -10,13 +10,13 @@ int main() {
 
     if ( x == 0 && y == 0)
     {
-        cout << "It lies in origin" << endl;
+        cout << "It lies in the origin" << endl;
     }
-    else if ( x == 0 && y != 0)
+    else if ( x == 0 )
     {
         cout << "It lies on the y-axis" << endl;
     }
-    else if ( y == 0 && x != 0)
+    else if ( y == 0 )
     {
         cout << "It lies on the x-axis" << endl;
     }
