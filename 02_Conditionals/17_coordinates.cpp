@@ -10,7 +10,7 @@ int main() {
 
     if ( x == 0 && y == 0)
     {
-        cout << "It lies in the origin" << endl;
+        cout << "It lies on the origin" << endl;
     }
     else if ( x == 0 )
     {

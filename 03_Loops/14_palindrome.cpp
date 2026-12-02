@@ -21,7 +21,7 @@ int main() {
     }
     else
     {
-        cout << "It is a not palindrome number" << endl;
+        cout << "It is not a palindrome number" << endl;
     }
     
     return 0;

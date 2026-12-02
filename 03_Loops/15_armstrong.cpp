@@ -31,7 +31,7 @@ int main() {
          temp = temp / 10;
         
     }
-        cout << sum ;
+    
     if ( orig == sum )
     {
         cout << "It is an armstrong number" << endl;

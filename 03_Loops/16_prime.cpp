@@ -16,14 +16,14 @@ int main() {
                 count++;
             }
         }
-            if ( count == 2)
-    {
-        cout << "It is a prime number" << endl;
-    }
-    else
-    {
-        cout << "It is not a prime number" << endl;
-    }
+        if ( count == 2)
+        {
+            cout << "It is a prime number" << endl;
+        }
+        else
+        {
+            cout << "It is not a prime number" << endl;
+        }
     }
     else
     {

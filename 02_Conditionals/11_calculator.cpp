@@ -28,9 +28,9 @@ int main() {
         cout << "Result: " << result << endl;
         break;
     case '/':
-        result = a / b;
             if (b != 0)
             {
+                result = a / b;
                 cout << "Result: " << result << endl;
             }else
             cout << "Not applicable" << endl;
