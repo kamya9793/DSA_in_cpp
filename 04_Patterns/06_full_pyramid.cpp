@@ -1,10 +1,10 @@
 #include <iostream>
 using namespace std;   /*
-                                *
-                              * *
-                            * * *
-                          * * * *
-                        * * * * *
+                                    *
+                                   ***
+                                  *****
+                                 *******
+                                *********
                         */
 
 int main() {
@@ -12,18 +12,24 @@ int main() {
     cout << "Enter a number (1-9): ";
     cin >> n;
 
-    for (int i = 1; i <= n; i++)
+    for (int i = 0; i < n; i++)
     {
     
-        for (int s = 1; s <= n - i; s++)
+        for (int j = 0; j < n-i-1; j++)
         {
-            cout << "  ";
+            cout << " ";
         }
         
-        for (int j = 1; j <= 2*i - 1; j++)
+        for (int j = 0; j < 2*i+1; j++)
         {
-            cout << "* ";
+            cout << "*";
         }
+    
+        for (int j = 0; j < n-i-1; j++)
+        {
+            cout << " ";
+        }
+
         cout << endl;
     }
 
